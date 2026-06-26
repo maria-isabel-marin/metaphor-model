@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>AI-Driven Metaphor Field-Loop Theory</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <script> </script>
   <style>
     :root {
       --primary: #00264d;
@@ -155,88 +156,27 @@
   </style>
 </head>
 
-<body>
+<script>
+  (function () {
+    const lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+    const savedLang = localStorage.getItem('site_lang');
 
-  <header>
-    <h1>AI-Driven Metaphor Field-Loop Theory</h1>
-    <p>
-      An integrated platform—resulting from PhD research—to register, analyze and explore cultural metaphors at scale.
-    </p>
-  </header>
+    if (savedLang === 'es') {
+      window.location.replace('/public/es/');
+      return;
+    }
+    if (savedLang === 'en') {
+      window.location.replace('/public/en/');
+      return;
+    }
 
-  <nav>
-    <a href="https://manager.metaphormodel.org">Metaphor Manager</a>
-    <a href="https://melt.metaphormodel.org">MELT Processing</a>
-    <a href="https://corpus.metaphormodel.org">Research Corpus</a>
-  </nav>
+    if (lang.startsWith('es')) {
+      window.location.replace('/public/es/');
+    } else {
+      window.location.replace('/public/en/');
+    }
+  })();
+</script>
 
-  <main>
 
-    <section class="intro">
-      <p>
-        This application supports the PhD research question:  
-        <em>“Can an AI-enabled system help us understand how cultural narratives are configured, and how do they prime social mobilization?”</em>
-      </p>
-      <p>
-        Built on Metaphor Field-Loop Theory (Valdivia, 2019) and powered by natural language processing.
-      </p>
-    </section>
-
-    <section id="manager" class="modules">
-      <div class="card">
-        <h2>Metaphor Manager</h2>
-        <p>Register, organize and review metaphorical expressions from multiple corpora.</p>
-        <a href="https://manager.metaphormodel.org" target="_blank">Go to Manager</a>
-      </div>
-      <div class="card">
-        <h2>MELT Processing</h2>
-        <p>Compute metaphor detection and analysis via Metaphor Field-Loop Theory.</p>
-        <a href="https://melt.metaphormodel.org" target="_blank">Go to Processing</a>
-      </div>
-      <div class="card">
-        <h2>Research Corpus</h2>
-        <p>Explore the Colombian Truth Commission report used as a test case.</p>
-        <a href="https://corpus.metaphormodel.org" target="_blank">View Corpus</a>
-      </div>
-    </section>
-
-    <section class="papers">
-      <h2>Previous MELT Model Applications</h2>
-      <p>For previous applications of the MELT model, you can review the following publications:</p>
-      <ul>
-        <li>
-          Valdivia, P. (2019). <strong>Narrating Crises and Populism in Southern Europe: A Cognitive and Cultural Approach to Discourse.</strong><br/>
-          John Benjamins Publishing Company.  
-          <a href="https://doi.org/10.1177/0047244119865083" target="_blank">https://doi.org/10.1177/0047244119865083</a>
-        </li>
-        <li>
-          Valdivia Milla, P., & Valdivia Martín, A. (2023). <strong>Conflictive cultural narratives in the collective memory of Spain’s political transition.</strong><br/>
-          In <em>Cultural Narratives in the 21st Century</em> (pp. 45–69). De Gruyter.  
-          <a href="https://doi.org/10.1515/9783110707793-003" target="_blank">https://doi.org/10.1515/9783110707793-003</a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="credits">
-      <h2>Project & Funding</h2>
-      <p>
-        Developed by PhD Canditate María Isabel Marín Morales under the supervision of Prof. Dr. Pablo Valdivia.
-      </p>
-      <p>
-        Graduate School for the Humanities - University of Groningen, NL.
-      </p>
-      <p>
-        Funded by Convocatoria 906/2021 of the Colombian Ministry of Science, Technology & Innovation  
-        (<a href="https://minciencias.gov.co/" target="_blank">minciencias.gov.co</a>).
-      </p>
-    </section>
-
-  </main>
-
-  <footer>
-    © 2025 AI-Driven Metaphor Field-Loop Theory. All rights reserved.  
-    
-  </footer>
-
-</body>
 </html>
