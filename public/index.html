@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>AI-Driven Metaphor Field-Loop Theory</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
-  <script> </script>
   <style>
     :root {
       --primary: #00264d;
@@ -156,27 +155,100 @@
   </style>
 </head>
 
-<script>
-  (function () {
-    const lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-    const savedLang = localStorage.getItem('site_lang');
+<body>
 
-    if (savedLang === 'es') {
-      window.location.replace('/public/es/');
-      return;
-    }
-    if (savedLang === 'en') {
-      window.location.replace('/public/en/');
-      return;
-    }
+  <header>
+    <h1 data-i18n="headerTitle">AI-Driven Metaphor Field-Loop Theory</h1>
+    <p data-i18n="headerSubtitle">
+      An integrated platform—resulting from PhD research—to register, analyze and explore cultural metaphors at scale.
+    </p>
+  </header>
 
-    if (lang.startsWith('es')) {
-      window.location.replace('/public/es/');
-    } else {
-      window.location.replace('/public/en/');
-    }
-  })();
-</script>
+  <!--selector de idioma sencillo-->
+
+  <nav>
+    <a href="https://manager.metaphormodel.org" data-i18n="navManager">Metaphor Manager</a>
+    <a href="https://melt.metaphormodel.org" data-i18n="navMElt">MELT Processing</a>
+    <a href="https://corpus.metaphormodel.org" data-i18n="navCorpus">Research Corpus</a>
+  
+    <!-- botones de idioma 
+    <span style="margin-left: 2rem;">
+      <button type="button" id="btn-en" data-i18n="langSwitchEn">English</button>
+      <button type="button" id="btn-es" data-i18n="langSwitchEs">Español</button>
+    </span>
+      -->
+  </nav>
 
 
+  <main>
+
+    <section class="intro">
+      <p data-i18n="introP1">
+        This application supports the PhD research question:  
+        <em>“Can an AI-enabled system help us understand how cultural narratives are configured, and how do they prime social mobilization?”</em>
+      </p>
+      <p data-i18n="introP2">
+        Built on Metaphor Field-Loop Theory (Valdivia, 2019) and powered by natural language processing.
+      </p>
+    </section>
+
+    <section id="manager" class="modules">
+      <div class="card">
+        <h2 data-i18n="cardManagerTitle">Metaphor Manager</h2>
+        <p data-i18n="cardManagerText">Register, organize and review metaphorical expressions from multiple corpora.</p>
+        <a href="https://manager.metaphormodel.org" target="_blank" data-i18n="cardManagerCta">Go to Manager</a>
+      </div>
+      <div class="card">
+        <h2 data-i18n="cardMeltTitle">MELT Processing</h2>
+        <p data-i18n="cardMeltText">Compute metaphor detection and analysis via Metaphor Field-Loop Theory.</p>
+        <a href="https://melt.metaphormodel.org" target="_blank" data-i18n="cardMeltCta">Go to Processing</a>
+      </div>
+      <div class="card">
+        <h2 data-i18n="cardCorpusTitle">Research Corpus</h2>
+        <p data-i18n="cardCorpusText">Explore the Colombian Truth Commission report used as a test case.</p>
+        <a href="https://corpus.metaphormodel.org" target="_blank" data-i18n="cardCorpusCta">View Corpus</a>
+      </div>
+    </section>
+
+    <section class="papers">
+      <h2 data-i18n="papersTitle">Previous MELT Model Applications</h2>
+      <p data-i18n="papersIntro">For previous applications of the MELT model, you can review the following publications:</p>
+      <ul>
+        <li>
+          Valdivia, P. (2019). <strong data-i18n="papersP1">Narrating Crises and Populism in Southern Europe: A Cognitive and Cultural Approach to Discourse.</strong><br/>
+          John Benjamins Publishing Company.  
+          <a href="https://doi.org/10.1177/0047244119865083" target="_blank">https://doi.org/10.1177/0047244119865083</a>
+        </li>
+        <li>
+          Valdivia Milla, P., & Valdivia Martín, A. (2023). <strong data-i18n="papersP2">Conflictive cultural narratives in the collective memory of Spain’s political transition.</strong><br/>
+          In <em>Cultural Narratives in the 21st Century</em> (pp. 45–69). De Gruyter.  
+          <a href="https://doi.org/10.1515/9783110707793-003" target="_blank">https://doi.org/10.1515/9783110707793-003</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="credits">
+      <h2 data-i18n="creditsTitle">Project & Funding</h2>
+      <p data-i18n="creditsP1">
+        Developed by PhD Canditate María Isabel Marín Morales under the supervision of Prof. Dr. Pablo Valdivia.
+      </p>
+      <p data-i18n="creditsP2">
+        Graduate School for the Humanities - University of Groningen, NL.
+      </p>
+      <p data-i18n="creditsP3">
+        Funded by Convocatoria 906/2021 of the Colombian Ministry of Science, Technology & Innovation  
+        (<a href="https://minciencias.gov.co/" target="_blank">minciencias.gov.co</a>).
+      </p>
+    </section>
+
+  </main>
+
+  <footer data-i18n="footer">
+    © 2025 AI-Driven Metaphor Field-Loop Theory. All rights reserved.  
+    
+  </footer>
+
+  <script src="lang.js"></script>
+
+</body>
 </html>

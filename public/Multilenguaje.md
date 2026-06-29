@@ -1,27 +1,3 @@
-Para generar la característica de multilenguaje en la main page, se realiza un redireccionamiento desde la pagina de inicio index.html en la carpeta public hacia el archivo html en el idioma configurado en el navegador, por medio del siguiente script:
+Para generar la característica de multilenguaje en la main page con el método de marcadores, se modifica página de inicio index.html colocando marcadores en los controles de texto que requieren traducción y estos textos se incorporan en archivos tipo json con las respectivas traducciones, para que se ejecute el renderizado de las traducciones se crea un script lang.js que detecta el idioma del navegador o el perfil de usuario en el sistema operativo y se carga el respectivo archivo json.
 
-<script>
-  (function () {
-    const lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-    const savedLang = localStorage.getItem('site_lang');
-
-    if (savedLang === 'es') {
-      window.location.replace('/public/es/');
-      return;
-    }
-    if (savedLang === 'en') {
-      window.location.replace('/public/en/');
-      return;
-    }
-
-    if (lang.startsWith('es')) {
-      window.location.replace('/public/es/');
-    } else {
-      window.location.replace('/public/en/');
-    }
-  })();
-</script>
-
-Para que este redireccionamiento funcione se crea una carpeta para cada idioma, en este caso se implementa en: inglés y es: español, pero para extenderla a otros idiomas se crea la carpeta específica del idioma deseado y se modifica el script para que admita este idioma. Si el idioma no se encuentra dentro de los implementado se redirecciona a la página por defecto en este caso inglés.
-
-Se recomienda realizar la traducción de las paginas estáticas con supervisión humana para que la información no pierda el enfoque y la usabilidad.
+La escalabilidad se logra implementando un archivo json por cada idioma que se requiera agregar, esto también mejora la mantenibilidad ya que no hay que modificar el html.
