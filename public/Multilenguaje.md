@@ -1,0 +1,3 @@
+Para generar la característica de multilenguaje en la main page con el método de marcadores, se modifica página de inicio index.html colocando marcadores en los controles de texto que requieren traducción y estos textos se incorporan en archivos tipo json con las respectivas traducciones, para que se ejecute el renderizado de las traducciones se crea un script lang.js que detecta el idioma del navegador o el perfil de usuario en el sistema operativo y se carga el respectivo archivo json.
+
+La escalabilidad se logra implementando un archivo json por cada idioma que se requiera agregar, esto también mejora la mantenibilidad ya que no hay que modificar el html.
